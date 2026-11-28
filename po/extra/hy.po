@@ -8,21 +8,24 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-06 19:03+0000\n"
-"PO-Revision-Date: 2018-10-18 14:13-0700\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-29 19:06+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/code/extra/"
+"hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/code.metainfo.xml.in:9
 msgid "Code"
-msgstr ""
+msgstr "Code"
 
 #: data/code.metainfo.xml.in:10
 msgid "The editor that works for you"
-msgstr ""
+msgstr "Խմբագրիչ, որն աշխատում է ձեզ համար"
 
 #: data/code.metainfo.xml.in:12
 msgid ""
@@ -31,6 +34,10 @@ msgid ""
 "files to ensure they're always up-to-date, and it remembers your tabs so you "
 "never lose your spot—even between sessions."
 msgstr ""
+"Անկախ նրանից՝ գրում եք Markdown-ով, թե կառավարում հավելվածի բարդ կոդային "
+"բազա, Code-ը ձեզ համար նախատեսված թեթև, բայց լիարժեք խմբագրիչ է։ Այն ավտոմատ "
+"պահպանում է ֆայլերը, որպեսզի դրանք միշտ արդիական լինեն, և հիշում է "
+"ներդիրները, որպեսզի երբեք չկորցնեք ձեր տեղը, նույնիսկ աշխատաշրջանների միջև։"
 
 #: data/code.metainfo.xml.in:13
 msgid ""
@@ -38,6 +45,10 @@ msgid ""
 "codebases. It comes with helpful Git integration to create and switch "
 "between branches and show changed files and lines within your projects."
 msgstr ""
+"Նախագծերի վրա հիմնված աշխատանքի համար նախագծված Code-ը տարբերում է ձեր "
+"առանձին կոդային բազաները։ Այն ունի օգտակար Git ինտեգրում՝ ճյուղեր ստեղծելու "
+"և դրանց միջև անցնելու, ինչպես նաև նախագծերում փոփոխված ֆայլերն ու տողերը "
+"ցուցադրելու համար։"
 
 #: data/code.metainfo.xml.in:14
 msgid ""
@@ -46,12 +57,17 @@ msgid ""
 "full syntax highlighting with nearly all programming, scripting, and markup "
 "languages."
 msgstr ""
+"Աշխատեք ձեր լեզվով. կոդ եք գրում Vala-ով, սցենարներ PHP-ով, թե նշագրում HTML-"
+"ով, Code-ը պատրաստ է։ Վայելեք շարահյուսության լիարժեք ընդգծումը գրեթե բոլոր "
+"ծրագրավորման, սկրիպտային և նշագրման լեզուների համար։"
 
 #: data/code.metainfo.xml.in:15
 msgid ""
 "Find anything in your current file, specific folders, or your whole project "
 "with options for case-sensitivity and regular expressions."
 msgstr ""
+"Գտեք ցանկացած բան ընթացիկ ֆայլում, ընտրված պանակներում կամ ամբողջ նախագծում՝ "
+"մեծատառերի հաշվառման և կանոնավոր արտահայտությունների ընտրանքներով։"
 
 #: data/code.metainfo.xml.in:16
 msgid ""
@@ -60,6 +76,10 @@ msgid ""
 "optional extensions for Markdown actions, spell checking, whitespace "
 "trimming, word completion, and more."
 msgstr ""
+"Խելացի գործառույթներ ամենուր՝ ավտոմատ նահանջ, խելացի կտրում/պատճենում, "
+"լռելյայն տեսանելի բացատանիշներ ընտրված տեքստում և տողերի վերջում, ինչպես նաև "
+"ընտրովի ընդլայնումներ Markdown գործողությունների, ուղղագրության ստուգման, "
+"ավելորդ բացատների հեռացման, բառերի լրացման և այլնի համար։"
 
 #: data/code.metainfo.xml.in:17
 msgid ""
@@ -67,68 +87,80 @@ msgid ""
 "needed with a handful of useful and well-considered extensions and "
 "preferences."
 msgstr ""
+"Հարմարեցրեք Code-ը ձեր աշխատաոճին. անհրաժեշտության դեպքում կարող եք փոխել "
+"վարքագիծն ու ինտերֆեյսը մի քանի օգտակար և մտածված ընդլայնումներով ու "
+"նախապատվություններով։"
 
 #: data/code.metainfo.xml.in:18
 msgid "There's a ton more:"
-msgstr ""
+msgstr "Կա շատ ավելին՝"
 
 #: data/code.metainfo.xml.in:20
 msgid ""
 "Solarized Light, Solarized Dark, and High Contrast color schemes that affect "
 "the whole UI"
 msgstr ""
+"Solarized Light, Solarized Dark և բարձր հակադրության գունային սխեմաներ, "
+"որոնք ազդում են ամբողջ ինտերֆեյսի վրա"
 
 #: data/code.metainfo.xml.in:21
 msgid "Togglable sidebar to fit your workflow"
-msgstr ""
+msgstr "Միացվող և անջատվող կողագոտի՝ ձեր աշխատաոճին համապատասխան"
 
 #: data/code.metainfo.xml.in:22
 msgid "Smart indentation and .editorconfig support"
-msgstr ""
+msgstr "Խելացի նահանջ և .editorconfig-ի աջակցություն"
 
 #: data/code.metainfo.xml.in:23
 msgid ""
 "Browser-class tabs with drag-and-drop, duplication, undo closing, and tab "
 "history"
 msgstr ""
+"Դիտարկիչի մակարդակի ներդիրներ՝ քաշել-գցելով, կրկնօրինակմամբ, փակման "
+"հետարկմամբ և ներդիրների պատմությամբ"
 
 #: data/code.metainfo.xml.in:24
 msgid "Display the current line and character—and quickly jump to a new line"
-msgstr ""
+msgstr "Ցուցադրեք ընթացիկ տողն ու նիշն ու արագ անցեք այլ տողի"
 
 #: data/code.metainfo.xml.in:25
 msgid ""
 "Scroll past the end of the file so you can keep the current line where it's "
 "comfortable"
-msgstr ""
+msgstr "Ոլորեք ֆայլի վերջից այն կողմ, որպեսզի ընթացիկ տողը պահեք հարմար դիրքում"
 
 #: data/code.metainfo.xml.in:26
 msgid "Optional mini-map to make navigating large files easier"
-msgstr ""
+msgstr "Ընտրովի մանրաքարտեզ՝ մեծ ֆայլերում նավարկումը հեշտացնելու համար"
 
 #: data/code.metainfo.xml.in:65
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/code.metainfo.xml.in:73
 msgid "New features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/code.metainfo.xml.in:75
 msgid ""
 "The font size in the terminal pane can now be changed independently of the "
 "document font size"
 msgstr ""
+"Տերմինալի վահանակի տառաչափն այժմ կարելի է փոխել փաստաթղթի տառաչափից անկախ"
 
 #: data/code.metainfo.xml.in:76
 msgid "The Close Other Tabs action now has the shortcut Shift + Ctrl + W"
 msgstr ""
+"«Փակել մյուս ներդիրները» գործողությունն այժմ ունի Shift + Ctrl + W "
+"դյուրանցումը"
 
 #: data/code.metainfo.xml.in:77
 msgid ""
 "A Find Matching Bracket action that works over the whole document is "
 "introduced, with the shortcut Shift + Ctrl + I"
 msgstr ""
+"Ավելացվել է «Գտնել համապատասխան փակագիծը» գործողությունը, որն աշխատում է "
+"ամբողջ փաստաթղթում՝ Shift + Ctrl + I դյուրանցմամբ"
 
 #: data/code.metainfo.xml.in:79 data/code.metainfo.xml.in:100
 #: data/code.metainfo.xml.in:122 data/code.metainfo.xml.in:153
@@ -139,31 +171,39 @@ msgstr ""
 #: data/code.metainfo.xml.in:401 data/code.metainfo.xml.in:450
 #: data/code.metainfo.xml.in:490
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/code.metainfo.xml.in:81
 msgid ""
 "The syntax is now correctly displayed in the format bar when the document is "
 "first opened"
 msgstr ""
+"Փաստաթուղթն առաջին անգամ բացելիս ձևաչափի գոտում այժմ ճիշտ է ցուցադրվում "
+"շարահյուսությունը"
 
 #: data/code.metainfo.xml.in:82
 msgid ""
 "Opening a document from the command line with the `-g` option now scrolls to "
 "the selected range"
 msgstr ""
+"Հրամանի տողից `-g` ընտրանքով փաստաթուղթ բացելիս այժմ ոլորվում է մինչև "
+"ընտրված միջակայքը"
 
 #: data/code.metainfo.xml.in:83
 msgid ""
 "When entering an ordered list in markdown mode, inserted lines are now "
 "indented and numbered correctly"
 msgstr ""
+"Markdown ռեժիմում համարակալված ցանկ մուտքագրելիս ավելացվող տողերն այժմ ճիշտ "
+"են նահանջվում և համարակալվում"
 
 #: data/code.metainfo.xml.in:84
 msgid ""
 "Several shortcuts are no longer intercepted by the main window when the "
 "terminal is focused"
 msgstr ""
+"Երբ Տերմինալը ֆոկուսում է, հիմնական պատուհանն այլևս չի որսում մի քանի "
+"դյուրանցումներ"
 
 #: data/code.metainfo.xml.in:85 data/code.metainfo.xml.in:102
 #: data/code.metainfo.xml.in:128 data/code.metainfo.xml.in:156
@@ -174,7 +214,7 @@ msgstr ""
 #: data/code.metainfo.xml.in:412 data/code.metainfo.xml.in:460
 #: data/code.metainfo.xml.in:492
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/code.metainfo.xml.in:115 data/code.metainfo.xml.in:146
 #: data/code.metainfo.xml.in:167 data/code.metainfo.xml.in:235
@@ -182,484 +222,587 @@ msgstr ""
 #: data/code.metainfo.xml.in:356 data/code.metainfo.xml.in:395
 #: data/code.metainfo.xml.in:443 data/code.metainfo.xml.in:475
 msgid "Improvements:"
-msgstr ""
+msgstr "Բարելավումներ՝"
 
 #: data/code.metainfo.xml.in:117
 msgid "The sidebar can now be focused using a keyboard shortcut"
-msgstr ""
+msgstr "Այժմ կողագոտին կարելի է ֆոկուսել ստեղնաշարային դյուրանցմամբ"
 
 #: data/code.metainfo.xml.in:118
 msgid ""
 "Closing a second window by headerbar or shortcut only closes that window, "
 "saving its documents"
 msgstr ""
+"Երկրորդ պատուհանը վերնագրագոտուց կամ դյուրանցմամբ փակելիս փակվում է միայն "
+"այդ պատուհանը՝ պահպանելով դրա փաստաթղթերը"
 
 #: data/code.metainfo.xml.in:119
 msgid "The system font is shown and can be selected in the Preferences dialog"
 msgstr ""
+"Համակարգի տառատեսակը ցուցադրվում է և կարող է ընտրվել Նախապատվությունների "
+"պատուհանում"
 
 #: data/code.metainfo.xml.in:120
 msgid ""
 "Improved desktop consistency and contrast by using user accent color for "
 "selections"
 msgstr ""
+"Բարելավվել են աշխատասեղանի միասնականությունն ու հակադրությունը՝ "
+"ընտրությունների համար օգտագործելով օգտատիրոջ շեշտադրման գույնը"
 
 #: data/code.metainfo.xml.in:124
 msgid "Closing all windows by shortcut now correctly saves all documents"
 msgstr ""
+"Բոլոր պատուհանները դյուրանցմամբ փակելիս այժմ բոլոր փաստաթղթերը ճիշտ "
+"պահպանվում են"
 
 #: data/code.metainfo.xml.in:125
 msgid ""
 "Filetypes excluded from stripping trailing whitespace are shown in the "
 "application menu"
 msgstr ""
+"Հավելվածի ցանկում ցուցադրվում են ֆայլերի այն տեսակները, որոնցում տողերի "
+"վերջի բացատները չեն հեռացվում"
 
 #: data/code.metainfo.xml.in:126
 msgid "Stripping trailing whitespace now correctly excludes string literals"
 msgstr ""
+"Տողերի վերջի բացատների հեռացումն այժմ ճիշտ է բացառում տողային լիտերալները"
 
 #: data/code.metainfo.xml.in:127
 msgid "Fuzzy searching for project files now correctly searches active project"
-msgstr ""
+msgstr "Նախագծի ֆայլերի մոտավոր որոնումն այժմ ճիշտ որոնում է ակտիվ նախագծում"
 
 #: data/code.metainfo.xml.in:148
 msgid ""
 "Trailing spaces are now removed when the document focuses out (subject to "
 "setting)"
 msgstr ""
+"Փաստաթղթից ֆոկուսը հեռանալիս այժմ հեռացվում են տողերի վերջի բացատները (ըստ "
+"կարգավորման)"
 
 #: data/code.metainfo.xml.in:149
 msgid "Focus following is implemented between textview and terminal pane"
-msgstr ""
+msgstr "Իրականացվել է ֆոկուսի հետևում տեքստի դաշտի և Տերմինալի վահանակի միջև"
 
 #: data/code.metainfo.xml.in:150
 msgid ""
 "A new dialog for branch actions (open, new) is implemented linked to hot-key "
 "Ctrl-B"
 msgstr ""
+"Իրականացվել է ճյուղի գործողությունների (բացել, նոր) նոր երկխոսության պատուհան"
+"՝ կապված Ctrl-B ստեղնին"
 
 #: data/code.metainfo.xml.in:151
 msgid "It is now possible to create a new document from a template"
-msgstr ""
+msgstr "Այժմ հնարավոր է ձևանմուշից ստեղծել նոր փաստաթուղթ"
 
 #: data/code.metainfo.xml.in:155
 msgid ""
 "Restoring screen state no longer can get stuck always restoring full screen"
 msgstr ""
+"Էկրանի վիճակի վերականգնումն այլևս չի կարող խրվել՝ միշտ վերականգնելով "
+"լիաէկրան ռեժիմը"
 
 #: data/code.metainfo.xml.in:169
 msgid ""
 "The high-contrast style-scheme is replaced by an elementary version with "
 "improved contrast for line numbers"
 msgstr ""
+"Բարձր հակադրության ոճային սխեման փոխարինվել է elementary-ի տարբերակով՝ "
+"տողերի համարների բարելավված հակադրությամբ"
 
 #: data/code.metainfo.xml.in:170
 msgid "The terminal pane now follows Terminal app color-scheme setting"
 msgstr ""
+"Տերմինալի վահանակն այժմ հետևում է Տերմինալ հավելվածի գունային սխեմայի "
+"կարգավորմանը"
 
 #: data/code.metainfo.xml.in:171
 msgid "It is now possible to disable syntax highlighting"
-msgstr ""
+msgstr "Այժմ հնարավոր է անջատել շարահյուսության ընդգծումը"
 
 #: data/code.metainfo.xml.in:172
 msgid "There is now an option to keep the project folders sorted"
-msgstr ""
+msgstr "Այժմ կա նախագծի պանակները տեսակավորված պահելու ընտրանք"
 
 #: data/code.metainfo.xml.in:176
 msgid "Absence of Terminal or Gnome settings no longer causes a crash"
 msgstr ""
+"Տերմինալի կամ GNOME-ի կարգավորումների բացակայությունն այլևս խափանում չի "
+"առաջացնում"
 
 #: data/code.metainfo.xml.in:177
 msgid "The terminal pane now handles the shell exiting gracefully"
-msgstr ""
+msgstr "Տերմինալի վահանակն այժմ սահուն է մշակում հրամանային թաղանթի ավարտը"
 
 #: data/code.metainfo.xml.in:178
 msgid ""
 "The terminal pane now follows the current active project path on start or "
 "opening"
 msgstr ""
+"Տերմինալի վահանակն այժմ գործարկման կամ բացման ժամանակ հետևում է ընթացիկ "
+"ակտիվ նախագծի ուղուն"
 
 #: data/code.metainfo.xml.in:179
 msgid "It is no longer possible to open multiple PasteBin dialogs"
-msgstr ""
+msgstr "Այլևս հնարավոր չէ բացել Pastebin-ի մի քանի երկխոսության պատուհան"
 
 #: data/code.metainfo.xml.in:180
 msgid "A cause of possible crashing by the sidebar on startup was fixed"
 msgstr ""
+"Շտկվել է գործարկման ժամանակ կողագոտու պատճառով հնարավոր խափանման պատճառը"
 
 #: data/code.metainfo.xml.in:181
 msgid "Two issues where global search shows incorrect information are fixed"
 msgstr ""
+"Շտկվել են երկու խնդիր, որոնց դեպքում գլոբալ որոնումը սխալ տեղեկություն էր "
+"ցույց տալիս"
 
 #: data/code.metainfo.xml.in:205
 msgid "The tooltips for C symbols are now more informative"
-msgstr ""
+msgstr "C սիմվոլների հուշումներն այժմ ավելի տեղեկատվական են"
 
 #: data/code.metainfo.xml.in:206
 msgid "Cloning success is now indicated by toast instead of a dialog"
 msgstr ""
+"Հաջող կլոնավորման մասին այժմ տեղեկացվում է բացվող ծանուցմամբ՝ երկխոսության "
+"պատուհանի փոխարեն"
 
 #: data/code.metainfo.xml.in:207
 msgid "Global search and local search now have the same case sensitivity"
-msgstr ""
+msgstr "Գլոբալ և տեղային որոնումներն այժմ մեծատառերը հաշվի են առնում նույն կերպ"
 
 #: data/code.metainfo.xml.in:208
 msgid ""
 "Opening a second window no longer results in duplicate project entries in "
 "the project chooser"
 msgstr ""
+"Երկրորդ պատուհան բացելիս նախագծի ընտրիչում այլևս կրկնվող նախագծեր չեն "
+"առաջանում"
 
 #: data/code.metainfo.xml.in:222
 msgid ""
 "The terminal pane is now synchronized with the Terminal app foreground, "
 "background and palette settings"
 msgstr ""
+"Տերմինալի վահանակն այժմ համաժամացված է Տերմինալ հավելվածի առաջին պլանի, ֆոնի "
+"և գունապնակի կարգավորումների հետ"
 
 #: data/code.metainfo.xml.in:223
 msgid ""
 "The terminal pane is now synchronized with GNOME font and cursor blink "
 "settings"
 msgstr ""
+"Տերմինալի վահանակն այժմ համաժամացված է GNOME-ի տառատեսակի և կուրսորի թարթման "
+"կարգավորումների հետ"
 
 #: data/code.metainfo.xml.in:237
 msgid ""
 "The Project Chooser context menu now includes an option to clone a remote "
 "git repository"
 msgstr ""
+"Նախագծի ընտրիչի համատեքստային ցանկն այժմ ներառում է հեռակա Git պահոց "
+"կլոնավորելու ընտրանքը"
 
 #: data/code.metainfo.xml.in:241
 msgid ""
 "The \"Open Folder\" action now appears in the Project Chooser context menu"
 msgstr ""
+"«Բացել պանակ» գործողությունն այժմ հայտնվում է նախագծի ընտրիչի համատեքստային "
+"ցանկում"
 
 #: data/code.metainfo.xml.in:242
 msgid "The Vala symbol pane now shows a spinner while loading"
 msgstr ""
+"Vala սիմվոլների վահանակն այժմ բեռնման ընթացքում ցուցադրում է պտտվող ինդիկատոր"
 
 #: data/code.metainfo.xml.in:243
 msgid "The filter in the C symbol pane now works"
-msgstr ""
+msgstr "C սիմվոլների վահանակի զտիչն այժմ աշխատում է"
 
 #: data/code.metainfo.xml.in:261
 msgid ""
 "A new gutter is added for adding/removing edit marks that can be navigated "
 "between with keyboard shortcuts"
 msgstr ""
+"Ավելացվել է նոր լուսանցք՝ խմբագրման նշումներ ավելացնելու և հեռացնելու համար, "
+"որոնց միջև կարելի է անցնել ստեղնաշարային դյուրանցումներով"
 
 #: data/code.metainfo.xml.in:262
 msgid "Remote branches may now be opened from the \"Branch\" menu"
-msgstr ""
+msgstr "Հեռակա ճյուղերն այժմ կարելի է բացել «Ճյուղ» ցանկից"
 
 #: data/code.metainfo.xml.in:263
 msgid ""
 "Options to overwrite or cancel are given when switching branch with "
 "uncommitted changes"
 msgstr ""
+"Չհաստատված փոփոխություններով ճյուղ փոխելիս առաջարկվում է վերագրել կամ "
+"չեղարկել"
 
 #: data/code.metainfo.xml.in:264
 msgid "The network can now be accessed from within the Flatpak"
-msgstr ""
+msgstr "Այժմ ցանցը հասանելի է Flatpak-ի ներսից"
 
 #: data/code.metainfo.xml.in:265
 msgid ""
 "The branch names in the \"Branch\" submenus are now sorted alphabetically"
 msgstr ""
+"«Ճյուղ» ենթացանկերի ճյուղերի անուններն այժմ տեսակավորվում են այբբենական "
+"կարգով"
 
 #: data/code.metainfo.xml.in:266
 msgid ""
 "The extension list now has switches instead of checkboxes in order to "
 "provide a larger target"
 msgstr ""
+"Ընդլայնումների ցանկում վանդակների փոխարեն այժմ փոխարկիչներ են՝ ավելի մեծ "
+"թիրախ ապահովելու համար"
 
 #: data/code.metainfo.xml.in:267
 msgid ""
 "The terminal pane now implements smart copy-paste and follows the \"natural-"
 "copy-paste\" setting of Terminal"
 msgstr ""
+"Տերմինալի վահանակն այժմ աջակցում է խելացի պատճենում-տեղադրումն ու հետևում "
+"Տերմինալի «natural-copy-paste» կարգավորմանը"
 
 #: data/code.metainfo.xml.in:268
 msgid "The Vala symbol pane now gives more information in the tooltips"
 msgstr ""
+"Vala սիմվոլների վահանակն այժմ հուշումներում ավելի շատ տեղեկություն է տալիս"
 
 #: data/code.metainfo.xml.in:272
 msgid "Launcher actions now have icons"
-msgstr ""
+msgstr "Գործարկիչի գործողություններն այժմ ունեն պատկերակներ"
 
 #: data/code.metainfo.xml.in:273
 msgid ""
 "Opening and immediately closing a new document no longer prevents further "
 "documents being opened"
 msgstr ""
+"Նոր փաստաթուղթ բացելն ու անմիջապես փակելն այլևս չի խանգարում հաջորդ "
+"փաստաթղթերի բացմանը"
 
 #: data/code.metainfo.xml.in:274
 msgid ""
 "The Vala symbol pane may only block the UI for a limited time if there are a "
 "large number of symbols"
 msgstr ""
+"Մեծ թվով սիմվոլների դեպքում Vala սիմվոլների վահանակն այժմ կարող է "
+"արգելափակել ինտերֆեյսը միայն սահմանափակ ժամանակով"
 
 #: data/code.metainfo.xml.in:275
 msgid "The \"Open in …\" menu is no longer empty when running as Flatpak"
-msgstr ""
+msgstr "«Բացել այստեղ …» ցանկն այլևս դատարկ չէ Flatpak-ով աշխատելիս"
 
 #: data/code.metainfo.xml.in:276
 msgid "The search term now persists until editing or closing the search bar."
 msgstr ""
+"Որոնման բառն այժմ պահպանվում է մինչև որոնման գոտին խմբագրելը կամ փակելը։"
 
 #: data/code.metainfo.xml.in:277
 msgid ""
 "No longer allow the parent or child of an open project to be itself opened "
 "as a project"
 msgstr ""
+"Այլևս չի թույլատրվում բաց նախագծի ծնող կամ ենթապանակն որպես նախագիծ բացել"
 
 #: data/code.metainfo.xml.in:278
 msgid "The active project dropdown now keeps in sync"
-msgstr ""
+msgstr "Ակտիվ նախագծի բացվող ցանկն այժմ համաժամացված է մնում"
 
 #: data/code.metainfo.xml.in:279
 msgid "Numbered lists are now handled correctly by Markdown plugin"
-msgstr ""
+msgstr "Համարակալված ցանկերն այժմ ճիշտ են մշակվում Markdown ընդլայնման կողմից"
 
 #: data/code.metainfo.xml.in:280
 msgid "The highlighting plugin now works with selections of more than one word"
 msgstr ""
+"Ընդգծման ընդլայնումն այժմ աշխատում է մեկից ավելի բառի ընտրության դեպքում"
 
 #: data/code.metainfo.xml.in:281
 msgid ""
 "The \"Open in …\" menu is now sorted and includes a \"Terminal Pane\" entry"
 msgstr ""
+"«Բացել այստեղ …» ցանկն այժմ տեսակավորված է և ներառում է «Տերմինալի վահանակ» "
+"կետը"
 
 #: data/code.metainfo.xml.in:282
 msgid "Folders containing may items now expand faster without blocking the UI"
 msgstr ""
+"Բազմաթիվ տարրեր պարունակող պանակներն այժմ ավելի արագ են բացվում՝ առանց "
+"ինտերֆեյսն արգելափակելու"
 
 #: data/code.metainfo.xml.in:283
 msgid "Symbol Pane now always scrolls document to selected symbol"
 msgstr ""
+"Սիմվոլների վահանակն այժմ միշտ ոլորում է փաստաթուղթը մինչև ընտրված սիմվոլը"
 
 #: data/code.metainfo.xml.in:314
 msgid "Add symbol filter to Outline pane"
-msgstr ""
+msgstr "Կառուցվածքի վահանակում ավելացվել է սիմվոլների զտիչ"
 
 #: data/code.metainfo.xml.in:330
 msgid "The Terminal pane now has a settable default directory"
-msgstr ""
+msgstr "Տերմինալի վահանակն այժմ ունի կարգավորվող լռելյայն պանակ"
 
 #: data/code.metainfo.xml.in:331
 msgid "New Tab Bar with improved animations and Drag-n-Drop"
-msgstr ""
+msgstr "Ներդիրների նոր գոտի՝ բարելավված անիմացիաներով և քաշել-գցելով"
 
 #: data/code.metainfo.xml.in:358
 msgid ""
 "When opening a file in Code from the commandline or another app, a line/char "
 "position or selection range may be specified"
 msgstr ""
+"Հրամանի տողից կամ այլ հավելվածից Code-ում ֆայլ բացելիս կարելի է նշել տողի/"
+"նիշի դիրքը կամ ընտրության միջակայքը"
 
 #: data/code.metainfo.xml.in:359
 msgid "Add a fuzzy-find plugin which finds files in all open projects"
 msgstr ""
+"Ավելացվել է մոտավոր որոնման ընդլայնում, որը գտնում է ֆայլեր բոլոր բաց "
+"նախագծերում"
 
 #: data/code.metainfo.xml.in:360
 msgid "Save and restore the state of the terminal pane"
-msgstr ""
+msgstr "Տերմինալի վահանակի վիճակը պահպանվում և վերականգնվում է"
 
 #: data/code.metainfo.xml.in:364
 msgid ""
 "\"Find in Folder\" now works for all folders and text files, not only "
 "\".vala\" files"
 msgstr ""
+"«Գտնել պանակում» գործառույթն այժմ աշխատում է բոլոր պանակների և տեքստային "
+"ֆայլերի, ոչ միայն «.vala» ֆայլերի համար"
 
 #: data/code.metainfo.xml.in:365
 msgid "\"Follow System Style\" is now fully respected"
-msgstr ""
+msgstr "«Հետևել համակարգի ոճին» ընտրանքն այժմ լիովին պահպանվում է"
 
 #: data/code.metainfo.xml.in:366
 msgid "The \"--new-tab\" commandline option now works"
-msgstr ""
+msgstr "«--new-tab» հրամանի տողի ընտրանքն այժմ աշխատում է"
 
 #: data/code.metainfo.xml.in:367
 msgid "The symbol pane width is now synchronised and saved"
-msgstr ""
+msgstr "Սիմվոլների վահանակի լայնությունն այժմ համաժամացվում և պահպանվում է"
 
 #: data/code.metainfo.xml.in:368
 msgid ""
 "Project folders are automatically closed if they are externally renamed, "
 "moved or deleted"
 msgstr ""
+"Նախագծի պանակներն ավտոմատ փակվում են, եթե դրսից վերանվանվեն, տեղափոխվեն կամ "
+"ջնջվեն"
 
 #: data/code.metainfo.xml.in:369
 msgid "Fixed temporary backup files persisting under some circumstances"
-msgstr ""
+msgstr "Շտկվել է որոշ դեպքերում ժամանակավոր պահուստային ֆայլերի մնալը"
 
 #: data/code.metainfo.xml.in:370
 msgid "The Show-Replace action has been improved"
-msgstr ""
+msgstr "Բարելավվել է «Ցուցադրել փոխարինումը» գործողությունը"
 
 #: data/code.metainfo.xml.in:397
 msgid "Search options transferred to searchbar menu"
-msgstr ""
+msgstr "Որոնման ընտրանքները տեղափոխվել են որոնման գոտու ցանկ"
 
 #: data/code.metainfo.xml.in:398
 msgid "Whole word search option added"
-msgstr ""
+msgstr "Ավելացվել է ամբողջական բառերով որոնման ընտրանք"
 
 #: data/code.metainfo.xml.in:399
 msgid ""
 "Whole word, case sensitive mode and use regex search settings now persist"
 msgstr ""
+"Ամբողջական բառի, մեծատառերի հաշվառման և կանոնավոր արտահայտության որոնման "
+"կարգավորումներն այժմ պահպանվում են"
 
 #: data/code.metainfo.xml.in:403
 msgid "The search bar now updates properly after changing the active document"
-msgstr ""
+msgstr "Որոնման գոտին այժմ ճիշտ թարմացվում է ակտիվ փաստաթուղթը փոխելուց հետո"
 
 #: data/code.metainfo.xml.in:404
 msgid ""
 "Trying to save a document to an unwritable location is now handled better"
 msgstr ""
+"Չգրանցվող տեղադրությունում փաստաթուղթ պահպանելու փորձն այժմ ավելի լավ է "
+"մշակվում"
 
 #: data/code.metainfo.xml.in:405
 msgid ""
 "The system style is now followed by the symbol outline and when launched "
 "without open documents"
 msgstr ""
+"Համակարգի ոճին այժմ հետևում են սիմվոլների կառուցվածքն ու առանց բաց "
+"փաստաթղթերի գործարկված հավելվածը"
 
 #: data/code.metainfo.xml.in:406
 msgid "Mixed case sensitive search now works as expected"
-msgstr ""
+msgstr "Խառը մեծատառ-փոքրատառ որոնումն այժմ աշխատում է ինչպես սպասվում է"
 
 #: data/code.metainfo.xml.in:407
 msgid ""
 "The search results no longer change unexpectedly when focusing a document"
 msgstr ""
+"Որոնման արդյունքներն այլևս անսպասելիորեն չեն փոխվում փաստաթուղթը ֆոկուսելիս"
 
 #: data/code.metainfo.xml.in:408
 msgid ""
 "Now there is always an active project at startup if there are projects in "
 "the sidebar"
 msgstr ""
+"Այժմ գործարկման ժամանակ միշտ կա ակտիվ նախագիծ, եթե կողագոտում նախագծեր կան"
 
 #: data/code.metainfo.xml.in:409
 msgid ""
 "If a development branch is running this shows in the window title and in the "
 "dock tooltip"
 msgstr ""
+"Եթե գործարկված է մշակման ճյուղը, դա ցուցադրվում է պատուհանի վերնագրում և "
+"Dock-ի հուշման մեջ"
 
 #: data/code.metainfo.xml.in:410
 msgid "Ctrl+PageUp and Ctrl+PageDown shortcuts now switch tabs"
 msgstr ""
+"Ctrl+PageUp և Ctrl+PageDown դյուրանցումներն այժմ փոխարկում են ներդիրները"
 
 #: data/code.metainfo.xml.in:411
 msgid "Ensure active project at startup (include non-git folders)"
 msgstr ""
+"Գործարկման ժամանակ ապահովվել է ակտիվ նախագծի առկայությունը (ներառյալ ոչ Git "
+"պանակները)"
 
 #: data/code.metainfo.xml.in:445
 msgid "Redesigned app icon"
-msgstr ""
+msgstr "Վերաձևավորվել է հավելվածի պատկերակը"
 
 #: data/code.metainfo.xml.in:446
 msgid "New custom dark and light elementary styles for the source view"
-msgstr ""
+msgstr "Ելակոդի տեսքի համար ավելացվել են elementary-ի նոր մուգ և բաց ոճեր"
 
 #: data/code.metainfo.xml.in:447
 msgid "Option to follow the system dark style preference"
-msgstr ""
+msgstr "Ավելացվել է համակարգի մուգ ոճին հետևելու ընտրանք"
 
 #: data/code.metainfo.xml.in:448
 msgid "Ability to half tile on small notebook displays"
 msgstr ""
+"Ավելացվել է փոքր նոութբուքերի էկրաններին կիսով չափ տեղավորելու "
+"հնարավորություն"
 
 #: data/code.metainfo.xml.in:452
 msgid ""
 "Both Find on Page and Find in Project are now available from the app's menu "
 "instead of in the headerbar"
 msgstr ""
+"«Գտնել էջում» և «Գտնել նախագծում» գործողություններն այժմ հասանելի են "
+"հավելվածի ցանկից՝ վերնագրագոտու փոխարեն"
 
 #: data/code.metainfo.xml.in:453
 msgid ""
 "Options for hiding and showing panels are now all present in a compact set "
 "of linked buttons in the app's menu"
 msgstr ""
+"Վահանակները թաքցնելու և ցուցադրելու ընտրանքներն այժմ հավաքված են հավելվածի "
+"ցանկի կապակցված կոճակների կոմպակտ խմբում"
 
 #: data/code.metainfo.xml.in:454
 msgid ""
 "The sidebar now contains the project chooser button and fills the height of "
 "the window"
 msgstr ""
+"Կողագոտին այժմ պարունակում է նախագիծ ընտրելու կոճակն ու զբաղեցնում է "
+"պատուհանի ամբողջ բարձրությունը"
 
 #: data/code.metainfo.xml.in:455
 msgid "Starting a global search with text selected now pre-fills that text"
 msgstr ""
+"Ընտրված տեքստով գլոբալ որոնում սկսելիս այժմ այդ տեքստը նախապես լրացվում է"
 
 #: data/code.metainfo.xml.in:456
 msgid ""
 "The symbol outline pane is now shown to the right of the source view and can "
 "be shown and hidden with the keyboard shortcut \"Alt + \\\""
 msgstr ""
+"Սիմվոլների կառուցվածքի վահանակն այժմ ցուցադրվում է ելակոդի տեսքից աջ և կարող "
+"է ցուցադրվել ու թաքցվել «Alt + \\» ստեղնաշարային դյուրանցմամբ"
 
 #: data/code.metainfo.xml.in:457
 msgid ""
 "Terminal, Symbol outline, and the Strip Trailing Whitespace plugins are now "
 "part of the main codebase"
 msgstr ""
+"Տերմինալը, սիմվոլների կառուցվածքն ու տողերի վերջի բացատները հեռացնող "
+"ընդլայնումներն այժմ հիմնական կոդային բազայի մաս են"
 
 #: data/code.metainfo.xml.in:458
 msgid ""
 "Show an infobar when tab width settings are being overwritten by an "
 "EditorConfig file"
 msgstr ""
+"Ցուցադրվում է տեղեկատվական գոտի, երբ EditorConfig ֆայլը վերագրում է "
+"տաբուլյացիայի լայնության կարգավորումները"
 
 #: data/code.metainfo.xml.in:459
 msgid ""
 "The shortcut for rebuilding the completion word list is now \"Ctrl + |\""
-msgstr ""
+msgstr "Լրացման բառացանկը վերակառուցելու դյուրանցումն այժմ «Ctrl + |» է"
 
 #: data/code.metainfo.xml.in:477
 msgid ""
 "The current document filename is now shown as the window title in "
 "multitasking view"
 msgstr ""
+"Ընթացիկ փաստաթղթի ֆայլի անունն այժմ ցուցադրվում է որպես պատուհանի վերնագիր "
+"բազմախնդիր տեսքում"
 
 #: data/code.metainfo.xml.in:478
 msgid "Hidden folders are now shown in the project sidebar"
-msgstr ""
+msgstr "Թաքնված պանակներն այժմ ցուցադրվում են նախագծի կողագոտում"
 
 #: data/code.metainfo.xml.in:479
 msgid ""
 "The currently selected result and the number of results is displayed while "
 "searching"
 msgstr ""
+"Որոնման ընթացքում ցուցադրվում են ընտրված արդյունքն ու արդյունքների քանակը"
 
 #: data/code.metainfo.xml.in:480
 msgid "The search bar now has a regular expression mode"
-msgstr ""
+msgstr "Որոնման գոտին այժմ ունի կանոնավոր արտահայտությունների ռեժիմ"
 
 #: data/code.metainfo.xml.in:482
 msgid "Fixes:"
-msgstr ""
+msgstr "Շտկումներ՝"
 
 #: data/code.metainfo.xml.in:484
 msgid ""
 "It is now possible to change Git branch with untracked files present in a "
 "project"
-msgstr ""
+msgstr "Այժմ հնարավոր է փոխել Git ճյուղը, երբ նախագծում կան չհետևվող ֆայլեր"
 
 #: data/code.metainfo.xml.in:485
 msgid "Crashes are prevented while searching in large projects"
-msgstr ""
+msgstr "Կանխվել են խափանումները մեծ նախագծերում որոնելիս"
 
 #: data/code.metainfo.xml.in:486
 msgid ""
 "The correct document is now focused after opening Code from an external "
 "program"
-msgstr ""
+msgstr "Արտաքին ծրագրից Code-ը բացելուց հետո այժմ ֆոկուսվում է ճիշտ փաստաթուղթը"
 
 #: data/code.metainfo.xml.in:487
 msgid ""
 "Line duplication is now actioned correctly if there is no selection present"
-msgstr ""
+msgstr "Տողի կրկնօրինակումն այժմ ճիշտ է կատարվում, երբ ընտրություն չկա"
 
 #: data/code.metainfo.xml.in:488
 msgid "Code no longer crashes when asked to open an unknown URI format"
-msgstr ""
+msgstr "Code-ն այլևս չի խափանվում անհայտ URI ձևաչափ բացելիս"
 
 #: data/io.elementary.code.desktop.in.in:3
 msgid "@NAME@"
@@ -667,28 +810,29 @@ msgstr ""
 
 #: data/io.elementary.code.desktop.in.in:4
 msgid "Edit code files"
-msgstr ""
+msgstr "Խմբագրեք կոդի ֆայլեր"
 
 #: data/io.elementary.code.desktop.in.in:5
 msgid "Code Editor"
-msgstr ""
+msgstr "Կոդի խմբագրիչ"
 
 #: data/io.elementary.code.desktop.in.in:10
 msgid "text;IDE;scratch;code;"
-msgstr ""
+msgstr "տեքստ;խմբագրիչ;կոդ;text;IDE;scratch;code;"
 
 #: data/io.elementary.code.desktop.in.in:16
 msgid "New File"
-msgstr ""
+msgstr "Նոր ֆայլ"
 
 #: data/io.elementary.code.desktop.in.in:21
 msgid "New Window"
-msgstr ""
+msgstr "Նոր պատուհան"
 
 #: data/code.policy.in.in:10
 msgid "Run Code as Administrator"
-msgstr ""
+msgstr "Գործարկել Code-ն որպես ադմինիստրատոր"
 
 #: data/code.policy.in.in:11
 msgid "Authentication is required to run Code as Administrator"
 msgstr ""
+"Code-ն որպես ադմինիստրատոր գործարկելու համար պահանջվում է նույնականացում"
