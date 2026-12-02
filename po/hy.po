@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-06 19:03+0000\n"
-"PO-Revision-Date: 2026-11-29 19:06+0000\n"
+"PO-Revision-Date: 2026-12-03 20:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/code/code/"
 "hy/>\n"
@@ -513,21 +513,21 @@ msgstr "Փակել մյուս պանակները"
 msgid "Close %u Open Document"
 msgid_plural "Close %u Open Documents"
 msgstr[0] "Փակել %u բաց փաստաթուղթը"
-msgstr[1] "Փակել %u բաց փաստաթուղթը"
+msgstr[1] "Փակել %u բաց փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:218
 #, c-format
 msgid "Hide %u Open Document"
 msgid_plural "Hide %u Open Documents"
 msgstr[0] "Թաքցնել %u բաց փաստաթուղթը"
-msgstr[1] "Թաքցնել %u բաց փաստաթուղթը"
+msgstr[1] "Թաքցնել %u բաց փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:241
 #, c-format
 msgid "Restore %u Hidden Document"
 msgid_plural "Restore %u Hidden Documents"
 msgstr[0] "Վերականգնել %u թաքցված փաստաթուղթը"
-msgstr[1] "Վերականգնել %u թաքցված փաստաթուղթը"
+msgstr[1] "Վերականգնել %u թաքցված փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:274 src/Widgets/HeaderBar.vala:126
 msgid "Find in Project…"
@@ -898,14 +898,14 @@ msgstr "Տողի համարը"
 msgid "%d Space"
 msgid_plural "%d Spaces"
 msgstr[0] "%d բացատ"
-msgstr[1] "%d բացատ"
+msgstr[1] "%d բացատներ"
 
 #: src/Widgets/FormatBar.vala:302
 #, c-format
 msgid "%d Tab"
 msgid_plural "%d Tabs"
-msgstr[0] "%d տաբուլյացիա"
-msgstr[1] "%d տաբուլյացիա"
+msgstr[0] "%d Նահանջ"
+msgstr[1] "%d Նահանջներ"
 
 #: src/Widgets/HeaderBar.vala:37
 msgid "Open a file"
