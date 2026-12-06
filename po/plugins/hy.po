@@ -8,98 +8,103 @@ msgstr ""
 "Project-Id-Version: plugins\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-06 19:03+0000\n"
-"PO-Revision-Date: 2018-10-18 14:27-0700\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-29 19:06+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/code/plugins/"
+"hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: plugins/brackets-completion/brackets-completion.plugin:5
 msgid "Brackets Completion"
-msgstr ""
+msgstr "Փակագծերի լրացում"
 
 #: plugins/brackets-completion/brackets-completion.plugin:6
 msgid "Complete brackets while typing"
-msgstr ""
+msgstr "Լրացնել փակագծերը մուտքագրելիս"
 
 #: plugins/detect-indent/detect-indent.plugin:5
 msgid "Detect Indent"
-msgstr ""
+msgstr "Նահանջի հայտնաբերում"
 
 #: plugins/detect-indent/detect-indent.plugin:6
 msgid "Heuristically detect tab or space settings"
-msgstr ""
+msgstr "Էվրիստիկորեն հայտնաբերել տաբուլյացիայի կամ բացատի կարգավորումները"
 
 #: plugins/editorconfig/editorconfig.plugin:5
 msgid "EditorConfig"
-msgstr ""
+msgstr "EditorConfig"
 
 #: plugins/editorconfig/editorconfig.plugin:6
 msgid "Load settings from an EditorConfig file"
-msgstr ""
+msgstr "Բեռնել կարգավորումները EditorConfig ֆայլից"
 
 #: plugins/FuzzySearch/fuzzy-search.plugin:5
 msgid "Find Project Files"
-msgstr ""
+msgstr "Գտնել նախագծի ֆայլեր"
 
 #: plugins/FuzzySearch/fuzzy-search.plugin:6
 msgid "Fuzzy search for files in all open projects (Show using ALT + F)"
-msgstr ""
+msgstr "Ֆայլերի մոտավոր որոնում բոլոր բաց նախագծերում (ցուցադրել ALT + F-ով)"
 
 #: plugins/highlight-word-selection/highlight-word-selection.plugin:5
 msgid "Highlight Word Selection"
-msgstr ""
+msgstr "Բառի ընտրության ընդգծում"
 
 #: plugins/highlight-word-selection/highlight-word-selection.plugin:6
 msgid "Highlights all occurrences of words that are selected"
-msgstr ""
+msgstr "Ընդգծում է ընտրված բառերի բոլոր հանդիպումները"
 
 #: plugins/markdown-actions/markdown-actions.plugin:5
 msgid "Markdown Actions"
-msgstr ""
+msgstr "Markdown գործողություններ"
 
 #: plugins/markdown-actions/markdown-actions.plugin:6
 msgid "Adds keyboard shortcuts for quick editing Markdown files"
 msgstr ""
+"Ավելացնում է ստեղնաշարային դյուրանցումներ Markdown ֆայլերն արագ խմբագրելու "
+"համար"
 
 #: plugins/pastebin/pastebin.plugin:5
 msgid "Pastebin"
-msgstr ""
+msgstr "Pastebin"
 
 #: plugins/pastebin/pastebin.plugin:6
 msgid "Share files with pastebin service"
-msgstr ""
+msgstr "Ֆայլերով կիսվել Pastebin ծառայության միջոցով"
 
 #: plugins/preserve-indent/preserve-indent.plugin:5
 msgid "Preserve Indent"
-msgstr ""
+msgstr "Նահանջի պահպանում"
 
 #: plugins/preserve-indent/preserve-indent.plugin:6
 msgid "Maintains relative indent level of pasted text"
-msgstr ""
+msgstr "Պահպանում է տեղադրվող տեքստի հարաբերական նահանջը"
 
 #: plugins/spell/spell.plugin:5
 msgid "Spell Checker"
-msgstr ""
+msgstr "Ուղղագրության ստուգիչ"
 
 #: plugins/spell/spell.plugin:6
 msgid "Checks the spelling of your documents"
-msgstr ""
+msgstr "Ստուգում է փաստաթղթերի ուղղագրությունը"
 
 #: plugins/vim-emulation/vim-emulation.plugin:5
 msgid "Vim Emulation"
-msgstr ""
+msgstr "Vim-ի էմուլյացիա"
 
 #: plugins/vim-emulation/vim-emulation.plugin:6
 msgid "Use Vim commands in Code"
-msgstr ""
+msgstr "Օգտագործել Vim-ի հրամանները Code-ում"
 
 #: plugins/word-completion/word-completion.plugin:2
 msgid "Words Completion"
-msgstr ""
+msgstr "Բառերի լրացում"
 
 #: plugins/word-completion/word-completion.plugin:6
 msgid "Show a completion dialog with most used words from your files"
-msgstr ""
+msgstr "Ցուցադրել լրացման պատուհան ձեր ֆայլերի ամենաշատ օգտագործվող բառերով"

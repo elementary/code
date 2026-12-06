@@ -3,48 +3,50 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-06 19:03+0000\n"
-"PO-Revision-Date: 2015-12-21 13:38+0000\n"
-"Last-Translator: Mario Guerriero <Unknown>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-12-03 20:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/code/code/"
+"hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-05-03 06:00+0000\n"
-"X-Generator: Launchpad (build 18366)\n"
 
 #: plugins/FuzzySearch/FuzzySearch.vala:91
 msgid "Find Project Files"
-msgstr ""
+msgstr "Գտնել նախագծի ֆայլեր"
 
 #: plugins/FuzzySearch/FuzzySearchPopover.vala:44
 msgid "Find project files"
-msgstr ""
+msgstr "Գտնել նախագծի ֆայլեր"
 
 #: plugins/pastebin/pastebin.vala:139 plugins/pastebin/pastebin_dialog.vala:247
 #: plugins/pastebin/pastebin_dialog.vala:329
 msgid "Upload to Pastebin"
-msgstr ""
+msgstr "Վերբեռնել Pastebin-ում"
 
 #: plugins/pastebin/pastebin_dialog.vala:256
 msgid "Name:"
-msgstr ""
+msgstr "Անունը՝"
 
 #: plugins/pastebin/pastebin_dialog.vala:260
 msgid "Format:"
-msgstr ""
+msgstr "Ձևաչափը՝"
 
 #: plugins/pastebin/pastebin_dialog.vala:267
 msgid "Choose different format"
-msgstr ""
+msgstr "Ընտրել այլ ձևաչափ"
 
 #: plugins/pastebin/pastebin_dialog.vala:289
 msgid "Expiration:"
-msgstr ""
+msgstr "Ժամկետի ավարտ՝"
 
 #: plugins/pastebin/pastebin_dialog.vala:296
 msgid "Keep this paste private"
-msgstr ""
+msgstr "Պահել այս տեղադրումը գաղտնի"
 
 #: plugins/pastebin/pastebin_dialog.vala:328
 #: plugins/pastebin/pastebin_dialog.vala:383
@@ -54,15 +56,15 @@ msgstr ""
 #: src/Dialogs/GlobalSearchDialog.vala:87 src/Services/Document.vala:529
 #: src/Services/Document.vala:738 src/MainWindow.vala:985
 msgid "Cancel"
-msgstr ""
+msgstr "Չեղարկել"
 
 #: plugins/pastebin/pastebin_dialog.vala:355
 msgid "Available Formats"
-msgstr ""
+msgstr "Հասանելի ձևաչափեր"
 
 #: plugins/pastebin/pastebin_dialog.vala:385
 msgid "Select Format"
-msgstr ""
+msgstr "Ընտրել ձևաչափը"
 
 #: plugins/pastebin/pastebin_dialog.vala:441
 #: src/Dialogs/PreferencesDialog.vala:176
@@ -71,49 +73,49 @@ msgstr "Փակել"
 
 #: plugins/pastebin/pastebin_dialog.vala:480 src/Widgets/SearchBar.vala:149
 msgid "Never"
-msgstr ""
+msgstr "Երբեք"
 
 #: plugins/pastebin/pastebin_dialog.vala:481
 msgid "Ten minutes"
-msgstr ""
+msgstr "Տասը րոպե"
 
 #: plugins/pastebin/pastebin_dialog.vala:482
 msgid "One hour"
-msgstr ""
+msgstr "Մեկ ժամ"
 
 #: plugins/pastebin/pastebin_dialog.vala:483
 msgid "One day"
-msgstr ""
+msgstr "Մեկ օր"
 
 #: plugins/pastebin/pastebin_dialog.vala:484
 msgid "One month"
-msgstr ""
+msgstr "Մեկ ամիս"
 
 #: plugins/spell/spell.vala:79
 msgid "No Suitable Dictionaries Were Found"
-msgstr ""
+msgstr "Հարմար բառարաններ չեն գտնվել"
 
 #: plugins/spell/spell.vala:80
 msgid "Please install at least one [aspell] dictionary."
-msgstr ""
+msgstr "Տեղադրեք առնվազն մեկ [aspell] բառարան։"
 
 #: plugins/word-completion/plugin.vala:98
 #, c-format
 msgid "%s - Word Completion"
-msgstr ""
+msgstr "%s - բառերի լրացում"
 
 #: src/Dialogs/BranchActions/BranchActionDialog.vala:61
 #, c-format
 msgid "Perform branch action on project '%s'"
-msgstr ""
+msgstr "Կատարել ճյուղի գործողություն «%s» նախագծում"
 
 #: src/Dialogs/BranchActions/BranchActionDialog.vala:68
 msgid "Apply"
-msgstr ""
+msgstr "Կիրառել"
 
 #: src/Dialogs/BranchActions/BranchActionDialog.vala:75
 msgid "Checkout"
-msgstr ""
+msgstr "Անցնել ճյուղին"
 
 #. scan all children
 #. No need to show status when children shown
@@ -122,150 +124,152 @@ msgstr ""
 #: src/FolderManager/ProjectFolderItem.vala:328
 #: src/FolderManager/ProjectFolderItem.vala:334
 msgid "New"
-msgstr ""
+msgstr "Նոր"
 
 #: src/Dialogs/BranchActions/BranchActionDialog.vala:89
 #, c-format
 msgid "'%s' is not a git repository"
-msgstr ""
+msgstr "«%s»-ը Git պահոց չէ"
 
 #: src/Dialogs/BranchActions/BranchActionDialog.vala:92
 msgid "Unable to perform branch actions"
-msgstr ""
+msgstr "Չհաջողվեց կատարել ճյուղի գործողությունները"
 
 #: src/Dialogs/BranchActions/BranchCreatePage.vala:44
 msgid "Name of branch to create"
-msgstr ""
+msgstr "Ստեղծվող ճյուղի անունը"
 
 #: src/Dialogs/BranchActions/BranchCreatePage.vala:47
 msgid "Enter new branch name"
-msgstr ""
+msgstr "Մուտքագրեք նոր ճյուղի անունը"
 
 #: src/Dialogs/BranchActions/BranchListBox.vala:50
 msgid "Enter search term"
-msgstr ""
+msgstr "Մուտքագրեք որոնման բառը"
 
 #: src/Dialogs/BranchActions/BranchListBox.vala:53
 msgid "Recent Branches"
-msgstr ""
+msgstr "Վերջին ճյուղեր"
 
 #: src/Dialogs/BranchActions/BranchListBox.vala:54
 msgid "Local Branches"
-msgstr ""
+msgstr "Տեղային ճյուղեր"
 
 #: src/Dialogs/BranchActions/BranchListBox.vala:55
 msgid "Remote Branches"
-msgstr ""
+msgstr "Հեռակա ճյուղեր"
 
 #. /TRANSLATORS "Git" is a proper name and must not be translated
 #: src/Dialogs/CloneRepositoryDialog.vala:55
 msgid "Create a local clone of a Git repository"
-msgstr ""
+msgstr "Ստեղծել Git պահոցի տեղային կլոն"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:56
 msgid ""
 "The source repository and local folder must exist and have the required read "
 "and write permissions"
 msgstr ""
+"Սկզբնաղբյուր պահոցն ու տեղային պանակը պետք է գոյություն ունենան և ունենան "
+"կարդալու ու գրելու անհրաժեշտ թույլտվություններ"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:59
 msgid "Clone Repository"
-msgstr ""
+msgstr "Կլոնավորել պահոցը"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:69
 msgid "https://example.com/username/projectname.git"
-msgstr ""
+msgstr "https://example.com/username/projectname.git"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:93
 msgid "Select folder where the cloned repository will be created"
-msgstr ""
+msgstr "Ընտրեք պանակը, որտեղ կստեղծվի կլոնավորված պահոցը"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:96
 msgid "Select"
-msgstr ""
+msgstr "Ընտրել"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:118
 msgid "Repository URL"
-msgstr ""
+msgstr "Պահոցի URL"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:119
 msgid "Location"
-msgstr ""
+msgstr "Տեղադրություն"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:120
 msgid "Name of Clone"
-msgstr ""
+msgstr "Կլոնի անունը"
 
 #: src/Dialogs/CloneRepositoryDialog.vala:122
 msgid "Cloning in progress"
-msgstr ""
+msgstr "Կլոնավորումն ընթացքի մեջ է"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:41
 msgid "This folder is the parent of an open project"
 msgid_plural "This folder is the parent of open projects"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Այս պանակը բաց նախագծի ծնող պանակն է"
+msgstr[1] "Այս պանակը բաց նախագծերի ծնող պանակն է"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:47
 msgid "Opening this folder will close the child project"
 msgid_plural "Opening this folder will close all child projects"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Այս պանակի բացումը կփակի ենթանախագիծը"
+msgstr[1] "Այս պանակի բացումը կփակի բոլոր ենթանախագծերը"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:53
 msgid "Close Child Project"
 msgid_plural "Close Child Projects"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Փակել ենթանախագիծը"
+msgstr[1] "Փակել ենթանախագծերը"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:58
 msgid "This folder is a child of an open project"
-msgstr ""
+msgstr "Այս պանակը բաց նախագծի ենթապանակ է"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:59
 msgid "Opening this folder will close the parent project"
-msgstr ""
+msgstr "Այս պանակի բացումը կփակի ծնող նախագիծը"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:60
 msgid "Close Parent Project"
-msgstr ""
+msgstr "Փակել ծնող նախագիծը"
 
 #: src/Dialogs/CloseProjectsConfirmationDialog.vala:63
 msgid "Don't Open"
-msgstr ""
+msgstr "Չբացել"
 
 #: src/Dialogs/GlobalSearchDialog.vala:63
 msgid "The search term will be treated as a regex expression"
-msgstr ""
+msgstr "Որոնման բառը կդիտարկվի որպես կանոնավոր արտահայտություն"
 
 #: src/Dialogs/GlobalSearchDialog.vala:65
 msgid "Search will be case sensitive"
-msgstr ""
+msgstr "Որոնումը կտարբերի մեծատառերն ու փոքրատառերը"
 
 #: src/Dialogs/GlobalSearchDialog.vala:65
 msgid "Search will be case insensitive"
-msgstr ""
+msgstr "Որոնումը չի տարբերի մեծատառերն ու փոքրատառերը"
 
 #: src/Dialogs/GlobalSearchDialog.vala:66
 msgid "Search will match only whole words"
-msgstr ""
+msgstr "Որոնումը կգտնի միայն ամբողջական բառերը"
 
 #: src/Dialogs/GlobalSearchDialog.vala:69
 #, c-format
 msgid "Search for text in “%s”"
-msgstr ""
+msgstr "Որոնել տեքստ «%s»-ում"
 
 #: src/Dialogs/GlobalSearchDialog.vala:70
 msgid "The search term must be at least 3 characters long."
-msgstr ""
+msgstr "Որոնման բառը պետք է լինի առնվազն 3 նիշ։"
 
 #: src/Dialogs/GlobalSearchDialog.vala:89
 msgid "Search"
-msgstr ""
+msgstr "Որոնել"
 
 #: src/Dialogs/OverwriteUncommittedConfirmationDialog.vala:40
 msgid "There are uncommitted changes in the current branch"
-msgstr ""
+msgstr "Ընթացիկ ճյուղում կան չհաստատված (commit չարված) փոփոխություններ"
 
 #. /TRANSLATORS '%s' is a placeholder for the name of the branch to be checked out
 #: src/Dialogs/OverwriteUncommittedConfirmationDialog.vala:42
@@ -277,350 +281,357 @@ msgid ""
 "<i>It is recommended that uncommitted changes are stashed, committed, or "
 "reverted before proceeding.</i>"
 msgstr ""
+"Եթե հիմա անցնեք <b>'%s'</b> ճյուղին, չհաստատված փոփոխություններն ընդմիշտ "
+"կկորեն։\n"
+"\n"
+"<i>Նախքան շարունակելը խորհուրդ է տրվում չհաստատված փոփոխությունները պահել "
+"(stash), հաստատել (commit) կամ հետարկել։</i>"
 
 #: src/Dialogs/OverwriteUncommittedConfirmationDialog.vala:44
 msgid "Do not Checkout"
-msgstr ""
+msgstr "Չանցնել ճյուղին"
 
 #: src/Dialogs/OverwriteUncommittedConfirmationDialog.vala:45
 msgid "Checkout and Overwrite"
-msgstr ""
+msgstr "Անցնել և վերագրել"
 
 #: src/Dialogs/PreferencesDialog.vala:15 src/Widgets/HeaderBar.vala:212
 msgid "Preferences"
-msgstr ""
+msgstr "Նախապատվություններ"
 
 #: src/Dialogs/PreferencesDialog.vala:24
 msgid "General"
-msgstr ""
+msgstr "Ընդհանուր"
 
 #: src/Dialogs/PreferencesDialog.vala:25
 msgid "Save files when changed"
-msgstr ""
+msgstr "Փոփոխվելիս պահպանել ֆայլերը"
 
 #: src/Dialogs/PreferencesDialog.vala:27
 msgid "Strip trailing whitespace on save"
-msgstr ""
+msgstr "Պահպանելիս հեռացնել տողերի վերջի բացատները"
 
 #: src/Dialogs/PreferencesDialog.vala:29
 msgid "Except Plain Text, Markdown and YAML"
-msgstr ""
+msgstr "Բացի պարզ տեքստից, Markdown-ից և YAML-ից"
 
 #: src/Dialogs/PreferencesDialog.vala:32
 msgid "Smart cut/copy lines"
-msgstr ""
+msgstr "Խելացի կտրում/պատճենում ամբողջ տողերով"
 
 #: src/Dialogs/PreferencesDialog.vala:34
 msgid ""
 "Cutting or copying without an active selection will cut or copy the entire "
 "current line"
 msgstr ""
+"Առանց ակտիվ ընտրության կտրելը կամ պատճենելը կկտրի կամ կպատճենի ամբողջ "
+"ընթացիկ տողը"
 
 #: src/Dialogs/PreferencesDialog.vala:40
 msgid "Indentation width"
-msgstr ""
+msgstr "Նահանջի լայնություն"
 
 #: src/Dialogs/PreferencesDialog.vala:51
 msgid "Indentation"
-msgstr ""
+msgstr "Նահանջ"
 
 #: src/Dialogs/PreferencesDialog.vala:52
 msgid "Automatic indentation"
-msgstr ""
+msgstr "Ավտոմատ նահանջ"
 
 #: src/Dialogs/PreferencesDialog.vala:53
 msgid "Insert spaces instead of tabs"
-msgstr ""
+msgstr "Տաբուլյացիաների փոխարեն տեղադրել բացատներ"
 
 #: src/Dialogs/PreferencesDialog.vala:62
 msgid "Default build directory"
-msgstr ""
+msgstr "Կառուցման լռելյայն պանակ"
 
 #: src/Dialogs/PreferencesDialog.vala:72
 msgid "Projects"
-msgstr ""
+msgstr "Նախագծեր"
 
 #: src/Dialogs/PreferencesDialog.vala:83
 msgid "None"
-msgstr ""
+msgstr "Ոչ մեկը"
 
 #: src/Dialogs/PreferencesDialog.vala:84
 msgid "Current Line"
-msgstr ""
+msgstr "Ընթացիկ տող"
 
 #: src/Dialogs/PreferencesDialog.vala:85
 msgid "All"
-msgstr ""
+msgstr "Բոլորը"
 
 #: src/Dialogs/PreferencesDialog.vala:101
 msgid "Whitespace visible when not selected"
-msgstr ""
+msgstr "Բացատանիշները տեսանելի են, երբ ընտրված չեն"
 
 #: src/Dialogs/PreferencesDialog.vala:116
 msgid "Editor"
-msgstr ""
+msgstr "Խմբագրիչ"
 
 #: src/Dialogs/PreferencesDialog.vala:117
 msgid "Highlight matching brackets"
-msgstr ""
+msgstr "Ընդգծել համապատասխան փակագծերը"
 
 #: src/Dialogs/PreferencesDialog.vala:118
 msgid "Syntax highlighting"
-msgstr ""
+msgstr "Շարահյուսության ընդգծում"
 
 #: src/Dialogs/PreferencesDialog.vala:120
 msgid "Mini Map"
-msgstr ""
+msgstr "Մանրաքարտեզ"
 
 #: src/Dialogs/PreferencesDialog.vala:121
 msgid "Wrap lines"
-msgstr ""
+msgstr "Տողադարձել"
 
 #: src/Dialogs/PreferencesDialog.vala:122
 msgid "Line width guide"
-msgstr ""
+msgstr "Տողի լայնության ուղեցույց"
 
 #: src/Dialogs/PreferencesDialog.vala:128
 #, c-format
 msgid "Use system font (%s)"
-msgstr ""
+msgstr "Օգտագործել համակարգի տառատեսակը (%s)"
 
 #: src/Dialogs/PreferencesDialog.vala:138
 msgid "Font"
-msgstr ""
+msgstr "Տառատեսակ"
 
 #: src/Dialogs/PreferencesDialog.vala:153
 msgid "Behavior"
-msgstr ""
+msgstr "Վարքագիծ"
 
 #: src/Dialogs/PreferencesDialog.vala:154 src/SymbolPane/SymbolOutline.vala:39
 msgid "Interface"
-msgstr ""
+msgstr "Ինտերֆեյս"
 
 #: src/Dialogs/PreferencesDialog.vala:170 src/Services/PluginManager.vala:111
 msgid "Extensions"
-msgstr ""
+msgstr "Ընդլայնումներ"
 
 #: src/Dialogs/RestoreConfirmationDialog.vala:32
 msgid "Are You Sure You Want to Restore This File?"
-msgstr ""
+msgstr "Իսկապե՞ս ուզում եք վերականգնել այս ֆայլը։"
 
 #: src/Dialogs/RestoreConfirmationDialog.vala:33
 msgid "Restoring a file will undo all changes made since opening it"
-msgstr ""
+msgstr "Ֆայլի վերականգնումը կհետարկի բացելուց հետո արված բոլոր փոփոխությունները"
 
 #: src/Dialogs/RestoreConfirmationDialog.vala:35
 msgid "Don't Restore"
-msgstr ""
+msgstr "Չվերականգնել"
 
 #: src/Dialogs/RestoreConfirmationDialog.vala:37
 msgid "Restore Anyway"
-msgstr ""
+msgstr "Այնուամենայնիվ վերականգնել"
 
 #: src/FolderManager/FileItem.vala:49 src/FolderManager/FolderItem.vala:156
 msgid "Other Actions"
-msgstr ""
+msgstr "Այլ գործողություններ"
 
 #: src/FolderManager/FileItem.vala:55 src/FolderManager/FolderItem.vala:130
 msgid "Rename"
-msgstr ""
+msgstr "Վերանվանել"
 
 #: src/FolderManager/FileItem.vala:65 src/FolderManager/FolderItem.vala:138
 msgid "Move to Trash"
-msgstr ""
+msgstr "Տեղափոխել աղբարկղ"
 
 #: src/FolderManager/FileItem.vala:85 src/Application.vala:42
 msgid "New Window"
-msgstr ""
+msgstr "Նոր պատուհան"
 
 #: src/FolderManager/FileItem.vala:98 src/FolderManager/FolderItem.vala:186
 msgid "Other Application…"
-msgstr ""
+msgstr "Այլ հավելված…"
 
 #: src/FolderManager/FileItem.vala:113 src/FolderManager/FolderItem.vala:206
 msgid "Open In"
-msgstr ""
+msgstr "Բացել այստեղ"
 
 #: src/FolderManager/FileView.vala:72
 msgid "Folders"
-msgstr ""
+msgstr "Պանակներ"
 
 #: src/FolderManager/FolderItem.vala:146
 msgid "Find in Folder…"
-msgstr ""
+msgstr "Գտնել պանակում…"
 
 #: src/FolderManager/FolderItem.vala:177
 msgid "Terminal Pane"
-msgstr ""
+msgstr "Տերմինալի վահանակ"
 
 #: src/FolderManager/FolderItem.vala:212
 msgid "Folder"
-msgstr ""
+msgstr "Պանակ"
 
 #: src/FolderManager/FolderItem.vala:220
 msgid "Empty File"
-msgstr ""
+msgstr "Դատարկ ֆայլ"
 
 #: src/FolderManager/FolderItem.vala:238
 msgid "…too many templates"
-msgstr ""
+msgstr "…չափազանց շատ ձևանմուշներ"
 
 #: src/FolderManager/FolderItem.vala:241
 msgid "Templates"
-msgstr ""
+msgstr "Ձևանմուշներ"
 
 #: src/FolderManager/FolderItem.vala:546
 msgid "untitled folder"
-msgstr ""
+msgstr "անանուն պանակ"
 
 #: src/FolderManager/FolderItem.vala:546
 msgid "new file"
-msgstr ""
+msgstr "նոր ֆայլ"
 
 #: src/FolderManager/ProjectFolderItem.vala:135
 msgid "Set as Active Project"
-msgstr ""
+msgstr "Սահմանել որպես ակտիվ նախագիծ"
 
 #: src/FolderManager/ProjectFolderItem.vala:143
 msgid "Open in Terminal Pane"
-msgstr ""
+msgstr "Բացել Տերմինալի վահանակում"
 
 #: src/FolderManager/ProjectFolderItem.vala:171
 msgid "Branch Actions…"
-msgstr ""
+msgstr "Ճյուղի գործողություններ…"
 
 #: src/FolderManager/ProjectFolderItem.vala:181
 msgid "Close Folder"
-msgstr ""
+msgstr "Փակել պանակը"
 
 #: src/FolderManager/ProjectFolderItem.vala:189
 msgid "Close Other Folders"
-msgstr ""
+msgstr "Փակել մյուս պանակները"
 
 #: src/FolderManager/ProjectFolderItem.vala:206
 #, c-format
 msgid "Close %u Open Document"
 msgid_plural "Close %u Open Documents"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Փակել %u բաց փաստաթուղթը"
+msgstr[1] "Փակել %u բաց փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:218
 #, c-format
 msgid "Hide %u Open Document"
 msgid_plural "Hide %u Open Documents"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Թաքցնել %u բաց փաստաթուղթը"
+msgstr[1] "Թաքցնել %u բաց փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:241
 #, c-format
 msgid "Restore %u Hidden Document"
 msgid_plural "Restore %u Hidden Documents"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Վերականգնել %u թաքցված փաստաթուղթը"
+msgstr[1] "Վերականգնել %u թաքցված փաստաթուղթերը"
 
 #: src/FolderManager/ProjectFolderItem.vala:274 src/Widgets/HeaderBar.vala:126
 msgid "Find in Project…"
-msgstr ""
+msgstr "Գտնել նախագծում…"
 
 #: src/FolderManager/ProjectFolderItem.vala:334
 msgid "Modified"
-msgstr ""
+msgstr "Փոփոխված"
 
 #: src/FolderManager/ProjectFolderItem.vala:395
 #, c-format
 msgid "Error while creating new branch: “%s”"
-msgstr ""
+msgstr "Նոր ճյուղ ստեղծելու սխալ՝ «%s»"
 
 #. Empty files are valid text files
 #: src/Services/Document.vala:422
 #, c-format
 msgid "%s Is Not a Text File"
-msgstr ""
+msgstr "%s-ը տեքստային ֆայլ չէ"
 
 #: src/Services/Document.vala:423
 msgid "Code will not load this type of file."
-msgstr ""
+msgstr "Code-ը չի բեռնի այս տեսակի ֆայլը։"
 
 #: src/Services/Document.vala:425
 msgid "Load Anyway"
-msgstr ""
+msgstr "Այնուամենայնիվ բեռնել"
 
 #: src/Services/Document.vala:446
 #, c-format
 msgid "Loading File “%s” Is Taking a Long Time"
-msgstr ""
+msgstr "«%s» ֆայլի բեռնումը տևում է երկար"
 
 #: src/Services/Document.vala:447
 msgid "Please wait while Code is loading the file."
-msgstr ""
+msgstr "Սպասեք, մինչ Code-ը բեռնում է ֆայլը։"
 
 #: src/Services/Document.vala:449
 msgid "Cancel Loading"
-msgstr ""
+msgstr "Չեղարկել բեռնումը"
 
 #: src/Services/Document.vala:517
 #, c-format
 msgid "Save changes to “%s” before closing?"
-msgstr ""
+msgstr "Պահպանե՞լ «%s»-ի փոփոխությունները նախքան փակելը։"
 
 #: src/Services/Document.vala:518
 msgid "If you don't save, changes will be permanently lost."
-msgstr ""
+msgstr "Եթե չպահպանեք, փոփոխություններն ընդմիշտ կկորեն։"
 
 #: src/Services/Document.vala:526
 msgid "Close Without Saving"
-msgstr ""
+msgstr "Փակել առանց պահպանելու"
 
 #: src/Services/Document.vala:530 src/Services/Document.vala:737
 msgid "Save"
-msgstr ""
+msgstr "Պահպանել"
 
 #: src/Services/Document.vala:696
 #, c-format
 msgid "Saving to “%s” failed."
-msgstr ""
+msgstr "Չհաջողվեց պահպանել «%s»-ում։"
 
 #: src/Services/Document.vala:726 src/MainWindow.vala:973
 msgid "All files"
-msgstr ""
+msgstr "Բոլոր ֆայլերը"
 
 #: src/Services/Document.vala:730 src/MainWindow.vala:977
 msgid "Text files"
-msgstr ""
+msgstr "Տեքստային ֆայլեր"
 
 #: src/Services/Document.vala:734
 msgid "Save File"
-msgstr ""
+msgstr "Պահպանել ֆայլը"
 
 #: src/Services/Document.vala:828 src/Services/Document.vala:846
 msgid "New Document"
-msgstr ""
+msgstr "Նոր փաստաթուղթ"
 
 #. No path for a new document
 #: src/Services/Document.vala:848
 #, c-format
 msgid "Cannot save this document to %s"
-msgstr ""
+msgstr "Չհաջողվեց պահպանել այս փաստաթուղթը %s-ում"
 
 #. Show an error view which says "Hey, I cannot read that file!"
 #: src/Services/Document.vala:939
 #, c-format
 msgid "Cannot read text in file “%s”"
-msgstr ""
+msgstr "Չհաջողվեց կարդալ «%s» ֆայլի տեքստը"
 
 #: src/Services/Document.vala:942
 msgid "You may not have permission to read the file."
-msgstr ""
+msgstr "Հնարավոր է՝ ֆայլը կարդալու թույլտվություն չունեք։"
 
 #: src/Services/Document.vala:944
 msgid "The file may be corrupt or may not be a text file"
-msgstr ""
+msgstr "Ֆայլը կարող է վնասված լինել կամ տեքստային ֆայլ չլինել"
 
 #. Lack of read permission results in empty content string. Do not give option to open
 #. in new document in that case.
 #: src/Services/Document.vala:950
 msgid "Show Anyway"
-msgstr ""
+msgstr "Այնուամենայնիվ ցուցադրել"
 
 #: src/Services/Document.vala:981
 #, c-format
@@ -628,93 +639,99 @@ msgid ""
 "The location containing the file “%s” was unmounted and there are unsaved "
 "changes."
 msgstr ""
+"«%s» ֆայլը պարունակող տեղադրությունն ապամոնտաժվել է, և կան չպահպանված "
+"փոփոխություններ։"
 
 #: src/Services/Document.vala:983
 #, c-format
 msgid "File “%s” was deleted, renamed or moved and there are unsaved changes."
 msgstr ""
+"«%s» ֆայլը ջնջվել, վերանվանվել կամ տեղափոխվել է, և կան չպահպանված "
+"փոփոխություններ։"
 
 #. Check external changes after loading
 #. The file has become unwritable while changes are pending
 #: src/Services/Document.vala:997
 #, c-format
 msgid "File “%s” does not have write permission."
-msgstr ""
+msgstr "«%s» ֆայլը գրելու թույլտվություն չունի։"
 
 #: src/Services/Document.vala:1047
 #, c-format
 msgid "File “%s” was modified by an external application"
-msgstr ""
+msgstr "«%s» ֆայլը փոփոխվել է արտաքին հավելվածի կողմից"
 
 #: src/Services/Document.vala:1052
 msgid ""
 "There are also unsaved changes. Reloading the document will overwrite the "
 "unsaved changes."
 msgstr ""
+"Կան նաև չպահպանված փոփոխություններ։ Փաստաթղթի վերաբեռնումը կվերագրի "
+"չպահպանված փոփոխությունները։"
 
 #: src/Services/Document.vala:1056
 msgid "The document changed externally since you last saved it."
-msgstr ""
+msgstr "Փաստաթուղթը փոփոխվել է դրսից՝ ձեր վերջին պահպանումից հետո։"
 
 #: src/Services/Document.vala:1072
 #, c-format
 msgid "“%s” can't be saved here. Save a duplicate somewhere else?"
-msgstr ""
+msgstr "«%s»-ը հնարավոր չէ պահպանել այստեղ։ Պահպանե՞լ կրկնօրինակն այլ տեղում։"
 
 #: src/Services/Document.vala:1082
 msgid "Ignore"
-msgstr ""
+msgstr "Անտեսել"
 
 #: src/Services/Document.vala:1084
 msgid "Save Duplicate…"
-msgstr ""
+msgstr "Պահպանել կրկնօրինակը…"
 
 #: src/Services/Document.vala:1133
 msgid "Continue"
-msgstr ""
+msgstr "Շարունակել"
 
 #: src/Services/Document.vala:1135
 msgid "Reload"
-msgstr ""
+msgstr "Վերաբեռնել"
 
 #: src/Services/Document.vala:1138
 msgid "Overwrite"
-msgstr ""
+msgstr "Վերագրել"
 
 #: src/Services/Document.vala:1141
 msgid "Save Document elsewhere"
-msgstr ""
+msgstr "Պահպանել փաստաթուղթն այլ տեղում"
 
 #: src/Services/MonitoredRepository.vala:254
 #, c-format
 msgid "Remote Branch '%s' not found"
-msgstr ""
+msgstr "«%s» հեռակա ճյուղը չի գտնվել"
 
 #: src/Services/MonitoredRepository.vala:255
 msgid ""
 "The requested branch was not found in any remote linked to this repository"
-msgstr ""
+msgstr "Պահանջված ճյուղը չի գտնվել այս պահոցին կապված որևէ հեռակա պահոցում"
 
 #: src/Services/MonitoredRepository.vala:343
 msgid "An error occurred while checking out the requested branch"
-msgstr ""
+msgstr "Պահանջված ճյուղին անցնելիս սխալ է տեղի ունեցել"
 
 #. /TRANSLATORS "%.8s" is a placeholder for the first 8 characters of a commit reference
 #: src/Services/MonitoredRepository.vala:385
 #, c-format
 msgid "%.8s (detached)"
-msgstr ""
+msgstr "%.8s (անջատված)"
 
 #. Remove fake fields created by the vala parser.
 #: src/SymbolPane/C/CtagsSymbolOutline.vala:79
 #: src/SymbolPane/Vala/ValaSymbolOutline.vala:193
 #: src/SymbolPane/SymbolOutline.vala:92
 msgid "Symbols"
-msgstr ""
+msgstr "Սիմվոլներ"
 
 #: src/SymbolPane/Vala/ValaSymbolOutline.vala:122
 msgid "Too Many Symbols"
-msgstr ""
+msgstr "Չափազանց շատ սիմվոլներ"
 
 #: src/SymbolPane/Vala/ValaSymbolOutline.vala:123
 #, c-format
@@ -722,283 +739,281 @@ msgid ""
 "%s contains too many Vala symbols.\n"
 "Parsing and showing them took too long."
 msgstr ""
+"%s-ը չափազանց շատ Vala սիմվոլներ է պարունակում։\n"
+"Դրանց վերլուծությունն ու ցուցադրումը չափազանց երկար տևեց։"
 
 #: src/SymbolPane/Vala/ValaSymbolOutline.vala:194
 #, c-format
 msgid "Vala symbols found in %s"
-msgstr ""
+msgstr "%s-ում գտնված Vala սիմվոլներ"
 
 #: src/SymbolPane/SymbolOutline.vala:23
 msgid "Class"
-msgstr ""
+msgstr "Դաս"
 
 #: src/SymbolPane/SymbolOutline.vala:25
 msgid "Property"
-msgstr ""
+msgstr "Հատկություն"
 
 #: src/SymbolPane/SymbolOutline.vala:27
 msgid "Signal"
-msgstr ""
+msgstr "Ազդանշան"
 
 #: src/SymbolPane/SymbolOutline.vala:29
 msgid "Method"
-msgstr ""
+msgstr "Մեթոդ"
 
 #: src/SymbolPane/SymbolOutline.vala:31
 msgid "Struct"
-msgstr ""
+msgstr "Կառուցվածք"
 
 #: src/SymbolPane/SymbolOutline.vala:33
 msgid "Enum"
-msgstr ""
+msgstr "Թվարկում"
 
 #: src/SymbolPane/SymbolOutline.vala:35
 msgid "Constant"
-msgstr ""
+msgstr "Հաստատուն"
 
 #: src/SymbolPane/SymbolOutline.vala:37
 msgid "Constructor"
-msgstr ""
+msgstr "Կառուցիչ"
 
 #: src/SymbolPane/SymbolOutline.vala:41
 msgid "Namespace"
-msgstr ""
+msgstr "Անվանատարածք"
 
 #: src/SymbolPane/SymbolOutline.vala:43
 msgid "Other"
-msgstr ""
+msgstr "Այլ"
 
 #: src/SymbolPane/SymbolOutline.vala:96
 msgid "Find Symbol"
-msgstr ""
+msgstr "Գտնել սիմվոլ"
 
 #: src/SymbolPane/SymbolOutline.vala:105
 msgid "Filter symbol type"
-msgstr ""
+msgstr "Զտել սիմվոլի տեսակը"
 
 #: src/SymbolPane/SymbolOutline.vala:125
 msgid "Select All"
-msgstr ""
+msgstr "Ընտրել բոլորը"
 
 #: src/SymbolPane/SymbolOutline.vala:131
 msgid "Deselect All"
-msgstr ""
+msgstr "Ապաընտրել բոլորը"
 
 #: src/Widgets/ChooseProjectButton.vala:9
 msgid "No Project Selected"
-msgstr ""
+msgstr "Նախագիծ ընտրված չէ"
 
 #: src/Widgets/ChooseProjectButton.vala:10
 #, c-format
 msgid "Active Git Project: %s"
-msgstr ""
+msgstr "Ակտիվ Git նախագիծ՝ %s"
 
 #: src/Widgets/ChooseProjectButton.vala:47
 msgid "Filter projects"
-msgstr ""
+msgstr "Զտել նախագծերը"
 
 #: src/Widgets/ChooseProjectButton.vala:70
 msgid "Open Folder…"
-msgstr ""
+msgstr "Բացել պանակ…"
 
 #: src/Widgets/ChooseProjectButton.vala:75
 msgid "Clone Git Repository…"
-msgstr ""
+msgstr "Կլոնավորել Git պահոց…"
 
 #: src/Widgets/DocumentView.vala:100 src/Application.vala:41
 msgid "New Tab"
-msgstr ""
+msgstr "Նոր ներդիր"
 
 #: src/Widgets/DocumentView.vala:110
-#, fuzzy
-#| msgid "Close"
 msgid "Closed Tabs"
-msgstr "Փակել"
+msgstr "Փակված ներդիրներ"
 
 #: src/Widgets/DocumentView.vala:469
 #, c-format
 msgid "Text file from %s:%d"
-msgstr ""
+msgstr "Տեքստային ֆայլ՝ %s:%d"
 
 #: src/Widgets/DocumentView.vala:630
 msgid "Close Tabs to the Right"
-msgstr ""
+msgstr "Փակել աջ կողմի ներդիրները"
 
 #: src/Widgets/DocumentView.vala:631
 msgid "Close Other Tabs"
-msgstr ""
+msgstr "Փակել մյուս ներդիրները"
 
 #: src/Widgets/DocumentView.vala:632
-#, fuzzy
-#| msgid "Close"
 msgid "Close Tab"
-msgstr "Փակել"
+msgstr "Փակել ներդիրը"
 
 #: src/Widgets/DocumentView.vala:635
 msgid "Open in New Window"
-msgstr ""
+msgstr "Բացել նոր պատուհանում"
 
 #: src/Widgets/DocumentView.vala:636
 msgid "Duplicate Tab"
-msgstr ""
+msgstr "Կրկնօրինակել ներդիրը"
 
 #: src/Widgets/FormatBar.vala:48
 msgid "Some settings set by EditorConfig file"
-msgstr ""
+msgstr "Որոշ կարգավորումներ սահմանված են EditorConfig ֆայլով"
 
 #: src/Widgets/FormatBar.vala:51
 msgid "Automatic Indentation"
-msgstr ""
+msgstr "Ավտոմատ նահանջ"
 
 #: src/Widgets/FormatBar.vala:53
 msgid "Insert Spaces Instead Of Tabs"
-msgstr ""
+msgstr "Տաբուլյացիաների փոխարեն տեղադրել բացատներ"
 
 #: src/Widgets/FormatBar.vala:57
 msgid "Tab width"
-msgstr ""
+msgstr "Տաբուլյացիայի լայնություն"
 
 #: src/Widgets/FormatBar.vala:97
 msgid "Filter languages"
-msgstr ""
+msgstr "Զտել լեզուները"
 
 #: src/Widgets/FormatBar.vala:119
 msgid "Plain Text"
-msgstr ""
+msgstr "Պարզ տեքստ"
 
 #: src/Widgets/FormatBar.vala:148
 msgid "Document language"
-msgstr ""
+msgstr "Փաստաթղթի լեզուն"
 
 #: src/Widgets/FormatBar.vala:153
 msgid "Go To Line:"
-msgstr ""
+msgstr "Անցնել տողին՝"
 
 #: src/Widgets/FormatBar.vala:182
 msgid "Line number"
-msgstr ""
+msgstr "Տողի համարը"
 
 #: src/Widgets/FormatBar.vala:300
 #, c-format
 msgid "%d Space"
 msgid_plural "%d Spaces"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d բացատ"
+msgstr[1] "%d բացատներ"
 
 #: src/Widgets/FormatBar.vala:302
 #, c-format
 msgid "%d Tab"
 msgid_plural "%d Tabs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Նահանջ"
+msgstr[1] "%d Նահանջներ"
 
 #: src/Widgets/HeaderBar.vala:37
 msgid "Open a file"
-msgstr ""
+msgstr "Բացել ֆայլ"
 
 #: src/Widgets/HeaderBar.vala:46
 msgid "Save this file"
-msgstr ""
+msgstr "Պահպանել այս ֆայլը"
 
 #: src/Widgets/HeaderBar.vala:54
 msgid "Save this file with a different name"
-msgstr ""
+msgstr "Պահպանել այս ֆայլն այլ անունով"
 
 #: src/Widgets/HeaderBar.vala:62
 msgid "Restore this file"
-msgstr ""
+msgstr "Վերականգնել այս ֆայլը"
 
 #: src/Widgets/HeaderBar.vala:71
 msgid "Share"
-msgstr ""
+msgstr "Կիսվել"
 
 #: src/Widgets/HeaderBar.vala:79
 msgid "Zoom Out"
-msgstr ""
+msgstr "Փոքրացնել"
 
 #: src/Widgets/HeaderBar.vala:87
 msgid "Zoom 1:1"
-msgstr ""
+msgstr "Մասշտաբ 1:1"
 
 #: src/Widgets/HeaderBar.vala:95
 msgid "Zoom In"
-msgstr ""
+msgstr "Խոշորացնել"
 
 #: src/Widgets/HeaderBar.vala:117 src/MainWindow.vala:377
 msgid "Find on Page…"
-msgstr ""
+msgstr "Գտնել էջում…"
 
 #: src/Widgets/HeaderBar.vala:140
 msgid "Follow System Style"
-msgstr ""
+msgstr "Հետևել համակարգի ոճին"
 
 #: src/Widgets/HeaderBar.vala:190 src/MainWindow.vala:421
 msgid "Show Terminal"
-msgstr ""
+msgstr "Ցուցադրել Տերմինալը"
 
 #: src/Widgets/HeaderBar.vala:235
 msgid "Menu"
-msgstr ""
+msgstr "Ցանկ"
 
 #: src/Widgets/HeaderBar.vala:387
 msgid "Light"
-msgstr ""
+msgstr "Բաց"
 
 #: src/Widgets/HeaderBar.vala:390
 msgid "Dark"
-msgstr ""
+msgstr "Մուգ"
 
 #: src/Widgets/HeaderBar.vala:393
 msgid "Contrast"
-msgstr ""
+msgstr "Հակադրություն"
 
 #: src/Widgets/SearchBar.vala:117
 msgid "Find"
-msgstr ""
+msgstr "Գտնել"
 
 #: src/Widgets/SearchBar.vala:121
 msgid "No Results"
-msgstr ""
+msgstr "Արդյունքներ չկան"
 
 #: src/Widgets/SearchBar.vala:131
 msgid "Search next"
-msgstr ""
+msgstr "Որոնել հաջորդը"
 
 #: src/Widgets/SearchBar.vala:142
 msgid "Search previous"
-msgstr ""
+msgstr "Որոնել նախորդը"
 
 #: src/Widgets/SearchBar.vala:146
 msgid "Cyclic Search"
-msgstr ""
+msgstr "Շրջանաձև որոնում"
 
 #: src/Widgets/SearchBar.vala:150
 msgid "Mixed Case"
-msgstr ""
+msgstr "Խառը մեծատառ-փոքրատառ"
 
 #: src/Widgets/SearchBar.vala:151
 msgid "Always"
-msgstr ""
+msgstr "Միշտ"
 
 #: src/Widgets/SearchBar.vala:154
 msgid "Case Sensitive"
-msgstr ""
+msgstr "Մեծատառերի և փոքրատառերի հաշվառմամբ"
 
 #: src/Widgets/SearchBar.vala:161
 msgid "Use Regular Expressions"
-msgstr ""
+msgstr "Օգտագործել կանոնավոր արտահայտություններ"
 
 #: src/Widgets/SearchBar.vala:162
 msgid "Match Whole Words"
-msgstr ""
+msgstr "Համընկնեցնել ամբողջական բառերը"
 
 #: src/Widgets/SearchBar.vala:184
 msgid "Search Options"
-msgstr ""
+msgstr "Որոնման ընտրանքներ"
 
 #: src/Widgets/SearchBar.vala:206
 msgid "Replace With"
-msgstr ""
+msgstr "Փոխարինել հետևյալով"
 
 #: src/Widgets/SearchBar.vala:210
 msgid "Replace"
@@ -1006,211 +1021,211 @@ msgstr "Փոխարինել"
 
 #: src/Widgets/SearchBar.vala:214
 msgid "Replace all"
-msgstr ""
+msgstr "Փոխարինել բոլորը"
 
 #: src/Widgets/SearchBar.vala:553
 #, c-format
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 #: src/Widgets/SearchBar.vala:558
 msgid "no results"
-msgstr ""
+msgstr "արդյունքներ չկան"
 
 #: src/Widgets/Sidebar.vala:54
 msgid "Cloning complete"
-msgstr ""
+msgstr "Կլոնավորումն ավարտված է"
 
 #: src/Widgets/Sidebar.vala:82
 msgid "Collapse All"
-msgstr ""
+msgstr "Ծալել բոլորը"
 
 #: src/Widgets/Sidebar.vala:91
 msgid "Keep Sorted"
-msgstr ""
+msgstr "Պահել տեսակավորված"
 
 #: src/Widgets/Sidebar.vala:100
 msgid "Manage project folders…"
-msgstr ""
+msgstr "Կառավարել նախագծերի պանակները…"
 
 #: src/Widgets/SourceView.vala:216
 msgid "Sort Lines"
-msgstr ""
+msgstr "Տեսակավորել տողերը"
 
 #: src/Widgets/SourceView.vala:217
 msgid "Mark Line"
-msgstr ""
+msgstr "Նշել տողը"
 
 #: src/Widgets/SourceView.vala:218
 msgid "Previous Mark"
-msgstr ""
+msgstr "Նախորդ նշումը"
 
 #: src/Widgets/SourceView.vala:219
 msgid "Next Mark"
-msgstr ""
+msgstr "Հաջորդ նշումը"
 
 #: src/Widgets/SourceView.vala:220
 msgid "Toggle Comment"
-msgstr ""
+msgstr "Փոխարկել մեկնաբանությունը"
 
 #: src/Widgets/SourceView.vala:221
 msgid "Goto Matching Bracket"
-msgstr ""
+msgstr "Անցնել համապատասխան փակագծին"
 
 #: src/Widgets/SourceView.vala:905
 #, c-format
 msgid ""
 "A required bracket is missing or there is an extra bracket between lines %i "
 "and %i"
-msgstr ""
+msgstr "%i և %i տողերի միջև պակասում է անհրաժեշտ փակագիծ կամ կա ավելորդ փակագիծ"
 
 #: src/Widgets/SourceView.vala:907
 msgid "Matching bracket has different indent"
-msgstr ""
+msgstr "Համապատասխան փակագիծն այլ նահանջ ունի"
 
 #: src/Widgets/SourceView.vala:907
 msgid "No matching bracket found"
-msgstr ""
+msgstr "Համապատասխան փակագիծ չի գտնվել"
 
 #: src/Widgets/SourceView.vala:908
 msgid "You may need to adjust the indents"
-msgstr ""
+msgstr "Հնարավոր է՝ պետք է ճշգրտել նահանջները"
 
 #: src/Widgets/Terminal.vala:142
 msgid "Copy"
-msgstr ""
+msgstr "Պատճենել"
 
 #: src/Widgets/Terminal.vala:143
 msgid "Paste"
-msgstr ""
+msgstr "Տեղադրել"
 
 #: src/Widgets/WelcomeView.vala:26
 msgid "No Files Open"
-msgstr ""
+msgstr "Բաց ֆայլեր չկան"
 
 #: src/Widgets/WelcomeView.vala:27
 msgid "Open a file to begin editing."
-msgstr ""
+msgstr "Բացեք ֆայլ՝ խմբագրումն սկսելու համար։"
 
 #: src/Widgets/WelcomeView.vala:32
 msgid "New File"
-msgstr ""
+msgstr "Նոր ֆայլ"
 
 #: src/Widgets/WelcomeView.vala:32
 msgid "Create a new empty file."
-msgstr ""
+msgstr "Ստեղծել նոր դատարկ ֆայլ։"
 
 #: src/Widgets/WelcomeView.vala:33
 msgid "Open File"
-msgstr ""
+msgstr "Բացել ֆայլ"
 
 #: src/Widgets/WelcomeView.vala:33
 msgid "Open a saved file."
-msgstr ""
+msgstr "Բացել պահպանված ֆայլ։"
 
 #: src/Widgets/WelcomeView.vala:34
 msgid "Open Folder"
-msgstr ""
+msgstr "Բացել պանակ"
 
 #: src/Widgets/WelcomeView.vala:34
 msgid "Add a project folder to the sidebar."
-msgstr ""
+msgstr "Ավելացնել նախագծի պանակ կողագոտում։"
 
 #: src/Application.vala:43
 msgid "Print version info and exit"
-msgstr ""
+msgstr "Տպել տարբերակի տվյալներն ու դուրս գալ"
 
 #: src/Application.vala:44
 msgid "Open file at specified selection range"
-msgstr ""
+msgstr "Բացել ֆայլը նշված ընտրության միջակայքում"
 
 #: src/Application.vala:44
 msgid "<START_LINE[.START_COLUMN][-END_LINE[.END_COLUMN]]>"
-msgstr ""
+msgstr "<ՍԿԶԲԻ_ՏՈՂ[.ՍԿԶԲԻ_ՍՅՈՒՆ][-ՎԵՐՋԻ_ՏՈՂ[.ՎԵՐՋԻ_ՍՅՈՒՆ]]>"
 
 #: src/Application.vala:45
 msgid "[FILE…]"
-msgstr ""
+msgstr "[ՖԱՅԼ…]"
 
 #: src/MainWindow.vala:242
 #, c-format
 msgid "Code (%s)"
-msgstr ""
+msgstr "Code (%s)"
 
 #: src/MainWindow.vala:244
 msgid "Code"
-msgstr ""
+msgstr "Code"
 
 #: src/MainWindow.vala:372
 msgid "Hide search bar"
-msgstr ""
+msgstr "Թաքցնել որոնման գոտին"
 
 #: src/MainWindow.vala:388
 msgid "Hide Projects Sidebar"
-msgstr ""
+msgstr "Թաքցնել նախագծերի կողագոտին"
 
 #: src/MainWindow.vala:393
 msgid "Show Projects Sidebar"
-msgstr ""
+msgstr "Ցուցադրել նախագծերի կողագոտին"
 
 #: src/MainWindow.vala:402
 msgid "Hide Symbol Outline"
-msgstr ""
+msgstr "Թաքցնել սիմվոլների կառուցվածքը"
 
 #: src/MainWindow.vala:407
 msgid "Show Symbol Outline"
-msgstr ""
+msgstr "Ցուցադրել սիմվոլների կառուցվածքը"
 
 #: src/MainWindow.vala:416
 msgid "Hide Terminal"
-msgstr ""
+msgstr "Թաքցնել Տերմինալը"
 
 #. Update MainWindow title
 #. / TRANSLATORS: First placeholder is document name, second placeholder is app name
 #: src/MainWindow.vala:603
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #: src/MainWindow.vala:981
 msgid "Open some files"
-msgstr ""
+msgstr "Բացել ֆայլեր"
 
 #: src/MainWindow.vala:984
 msgid "Open"
-msgstr ""
+msgstr "Բացել"
 
 #: src/MainWindow.vala:1026
 msgid "_Open"
-msgstr ""
+msgstr "_Բացել"
 
 #: src/MainWindow.vala:1027
 msgid "_Cancel"
-msgstr ""
+msgstr "_Չեղարկել"
 
 #: src/MainWindow.vala:1097
 msgid "Cloning completed"
-msgstr ""
+msgstr "Կլոնավորումն ավարտվեց"
 
 #: src/MainWindow.vala:1098
 #, c-format
 msgid "Clone successfully created in %s"
-msgstr ""
+msgstr "Կլոնը հաջողությամբ ստեղծվել է %s-ում"
 
 #: src/MainWindow.vala:1106
 #, c-format
 msgid "Unable to clone %s"
-msgstr ""
+msgstr "Չհաջողվեց կլոնավորել %s-ը"
 
 #: src/MainWindow.vala:1114
 msgid "Retry"
-msgstr ""
+msgstr "Կրկին փորձել"
 
 #. /TRANSLATORS '%s' represents the quoted basename of a uri to be opened with the default app
 #: src/Utils.vala:212
 #, c-format
 msgid "Show '%s' with default app"
-msgstr ""
+msgstr "Ցուցադրել «%s»-ը լռելյայն հավելվածով"
 
 #~ msgid "Trash"
 #~ msgstr "Թափոնի զամբյուղ"
