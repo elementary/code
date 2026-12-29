@@ -12,7 +12,7 @@ Copyright: 2011-2014 Mario Guerriero <mario@elementaryos.org>
            2013 Cuzzie Lee <kelwin.lee@gmail.com>
            2012 Darcy Bras da Silva <dardevelin@cidadecool.com>
            2011, 2013 David Gomes <david@elementaryos.org>
-           2011 Gabriele Coletta <gdmg92@gmail.com>
+           2011-2012 Gabriele Coletta <gdmg92@gmail.com>
            2014 Garrett Finucane <garrettdreyfus@gmail.com>
            2013 Giacomo De Lazzari <giacky98.mail@gmail.com>
            2011 Giulio Collura <giulio.collura@gmail.com>
@@ -33,12 +33,10 @@ License: GPL-3.0+
 Files: plugins/pastebin/*
        src/Services/Settings.vala
        src/Widgets/SourceView.vala
-       src/Widgets/ShareMenu.vala
-       src/Widgets/ToolBar.vala
-       src/Dialogs/SaveOnCloseDialog.vala
+       src/Widgets/HeaderBar.vala
        src/Dialogs/PreferencesDialog.vala
        src/Services/Document.vala
-       src/Scratch.vala
+       src/Application.vala
 Copyright: 2011-2012 Giulio Collura <random.cpp@gmail.com>
            2012 Andrea Basso <andrea@elementaryos.org>
            2011-2014 Cody Garver <cody@elementaryos.org>
@@ -48,17 +46,6 @@ Copyright: 2011-2012 Giulio Collura <random.cpp@gmail.com>
            2011-2013 Mario Guerriero <mario@elementaryos.org>
            2014 Niclas Lockner <niclaslockner@gmail.com>
            2011-2012 Lucas Baudin <xapantu@gmail.com>
-License: LGPL-3.0
-
-
-Files: src/Dialogs/SaveDialog.vala
-Copyright: 2011-2012 Gabriele Coletta <gdmg92@gmail.com>
-License: LGPL-3.0
-
-
-Files: src/Services/ZeitgeistLogger.vala
-Copyright: 2012 Manish Sinha <manishsinha@ubuntu.com>
-           2012-2013 Mario Guerriero <mario@elementaryos.org>
 License: LGPL-3.0
 
 
